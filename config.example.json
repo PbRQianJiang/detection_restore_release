@@ -1,0 +1,19 @@
+{
+  "prompt_jsonl": "<PATH_TO_USER_PROMPT_JSONL>",
+  "work_dir": "<PATH_TO_USER_WRITABLE_CACHE_DIRECTORY>",
+  "results_json": "<PATH_TO_USER_OUTPUT_METRICS_JSON>",
+  "model_cache_dir": "<PATH_TO_USER_MODEL_CACHE>",
+  "models": {
+    "source_model_1": "<PATH_TO_LOCAL_MODEL_1>",
+    "source_model_2": "<PATH_TO_LOCAL_MODEL_2>",
+    "source_model_3": "<PATH_TO_LOCAL_MODEL_3>"
+  },
+  "device": "cuda:0",
+  "dtype": "float16",
+  "batch_size": 4,
+  "max_input_tokens": 512,
+  "max_new_tokens": 150,
+  "min_length": 50,
+  "train_steps": 500,
+  "seed": 20261208
+}
